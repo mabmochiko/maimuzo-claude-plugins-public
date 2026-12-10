@@ -10,9 +10,9 @@ curl --noproxy '*' -fsS --max-time 5 http://127.0.0.1:50021/version
 
 バージョンが返れば、セットアップ済み。接続できなければ、インストール済みの VOICEVOX を起動してエディタが開くまで待ち、同じコマンドで確認する。macOS では `open -a VOICEVOX` で起動できる。
 
-未インストールの場合は [VOICEVOX 公式ダウンロード](https://voicevox.hiroshiba.jp/#download) から、端末の OS と CPU に合うデスクトップ版を選ぶ。
+未インストールの場合は、動画を書き出す端末の OS と CPU アーキテクチャを先に確認し、[VOICEVOX 公式ダウンロード](https://voicevox.hiroshiba.jp/#download) で両方に合うデスクトップ版を選ぶ。配布ファイル名では ARM64 が `arm64`、x86-64 が `x64` または `x86_64` と表記されることがある。
 
-- Mac の Apple Silicon（M1 以降）は arm64、Intel Mac は x64 を選ぶ。DMG 版はディスクイメージを開いて VOICEVOX を「アプリケーション」へコピーし、そこから起動する。
+- macOS は「このMacについて」の「チップ」または「プロセッサ」で確認する。Apple のチップなら arm64、Intel プロセッサなら x64 を選ぶ。DMG 版はディスクイメージを開いて VOICEVOX を「アプリケーション」へコピーし、そこから起動する。
 - Windows・Linux では対応する配布物を選んで、[公式の使い方](https://voicevox.hiroshiba.jp/how_to_use/) に沿ってインストールする。
 - 初回起動時に音声合成エンジンのダウンロード画面が出たら CPU 版を選び、完了後に「エディタを起動」を押す。
 
